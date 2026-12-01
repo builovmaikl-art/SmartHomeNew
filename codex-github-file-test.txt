@@ -1,1 +1,1 @@
-GitHub connector write test v1
+GitHub connector write test v2
